@@ -8,6 +8,10 @@ argument_specs:
       Install and configure BareOS WebUI on your system.
     author: Robert de Bock
     options:
+      bareos_webui_package:
+        type: "str"
+        default: "bareos-webui-php"
+        description: "The package that provides the PHP webui. Use \"bareos-webui\" for Bareos versions before 25.1.3."
       bareos_webui_directors:
         type: "list"
         description: "A list of directors to connect to.."
