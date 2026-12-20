@@ -81,6 +81,11 @@ The default values for the variables are set in [`defaults/main.yml`](https://gi
 ---
 # defaults file for bareos_webui
 
+# The package that provides the PHP webui this role configures.
+# Since Bareos 25.1.3 it is "bareos-webui-php"; "bareos-webui" became the new Vue webui.
+# For older Bareos versions (for example subscription 20 - 23) set this to "bareos-webui".
+bareos_webui_package: bareos-webui-php
+
 bareos_webui_configuration:
   - section: session
     option: timeout
