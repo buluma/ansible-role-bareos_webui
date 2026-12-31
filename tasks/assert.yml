@@ -1,4 +1,12 @@
 ---
+- name: assert | Test bareos_webui_package
+  ansible.builtin.assert:
+    that:
+      - bareos_webui_package is defined
+      - bareos_webui_package is string
+      - bareos_webui_package | length > 0
+    quiet: true
+
 - name: assert | Test bareos_webui_directors
   ansible.builtin.assert:
     that:

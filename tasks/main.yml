@@ -21,7 +21,7 @@
 
 - name: Install bareos-webui
   ansible.builtin.package:
-    name: bareos-webui
+    name: "{{ bareos_webui_package }}"
   notify:
     - Restart httpd
 
